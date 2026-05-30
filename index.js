@@ -240,7 +240,7 @@ async function getLatestCodeForEmail(email) {
 
 bot.start((ctx) => {
   ctx.reply(
-    'ابعتلي الإيميل اللي عايز أجيب منه آخر كود.\n\nمثال:\nclient@example.com'
+    'ابعتلي الإيميل اللي عايز أجيب منه آخر كود.\n\nمثال:\n *****@bot.alqawan.com'
   );
 });
 
